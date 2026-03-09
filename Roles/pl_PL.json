@@ -466,7 +466,8 @@
         "otherNight": 67,
         "otherNightReminder": "Jeśli Wnuczek Babci został dziś zabity przez Demona: Babcia umiera.",
         "reminders": [
-            "Wnuczek"
+            "Wnuczek",
+            "Ginie"
         ],
         "setup": false,
         "ability": "Na początku gry dowiadujesz się, jaką postacią jest jeden z dobrych graczy. Jeśli Demon go zabije, umrzesz wraz z nim.",
@@ -528,9 +529,9 @@
         "otherNight": 14,
         "otherNightReminder": "Uprzednio chronieni i pijani gracze tracą odp. tokeny. Karczmarz wskazuje na dwóch graczy. Ci gracze są chronieni. Jeden jest pijany.",
         "reminders": [
-            "Pijany",
-            "Pijany",
-            "Chroniony"
+            "Chroniony",
+            "Chroniony",
+            "Pijany"
         ],
         "setup": false,
         "ability": "Każdej nocy* wybierz 2 graczy. Żaden z nich nie może umrzeć tej nocy, ale jeden z nich będzie pijany do zmierzchu.",
@@ -578,9 +579,9 @@
         "otherNight": 13,
         "otherNightReminder": "Jeśli Dworzanin nie wykorzystał jeszcze swojej umiejętności: Dworzanin albo kręci głową na \"nie\" albo wskazuje na postać w rozpisce postaci. Jeśli Dworzanin użył swoich umiejętności: Jeśli ta postać jest w grze, ten gracz jest pijany.",
         "reminders": [
-            "Pijany 1",
-            "Pijany 2",
             "Pijany 3",
+            "Pijany 2",
+            "Pijany 1",
             "Brak zdolności"
         ],
         "setup": false,
@@ -725,9 +726,9 @@
         "otherNight": 30,
         "otherNightReminder": "Pozwól Szaleńcowi wykonać akcje Demona. Umieść tokeny 'Atak'. Jeśli Szaleniec zaatakował graczy: Obudź Demona. Pokaż prawdziwemu Demonowi każdego zaznaczonego gracza. Usuń wszystkie tokeny \"Atak\" Szaleńca.",
         "reminders": [
-            "Atak 1",
-            "Atak 2",
-            "Atak 3"
+            "Wybrany",
+            "Wybrany",
+            "Wybrany"
         ],
         "setup": false,
         "ability": "Myślisz, że jesteś Demonem, ale nim nie jesteś. Demon wie, kim jesteś, oraz kogo wybierasz nocą.",
@@ -743,8 +744,8 @@
         "otherNight": 52,
         "otherNightReminder": "Jeśli dzisiaj zmarł Outsider: Ojciec Chrzestny wskazuje na gracza. Ten gracz umiera.",
         "reminders": [
-            "Ginie",
-            "Zginął dzisiaj"
+            "Zginął dzisiaj",
+            "Ginie"
         ],
         "setup": true,
         "ability": "Zaczynasz wiedząc jacy Outsiderzy są w grze. Jeśli dzisiaj któryś z nich umarł, dzisiejszą nocą wybierz gracza: ten gracz umiera. [-1 lub +1 Outsider]",
@@ -807,8 +808,8 @@
         "otherNight": 36,
         "otherNightReminder": "Jeśli nikt nie umarł w ciągu dnia: Zombuul wskazuje na gracza. Ten gracz umiera.",
         "reminders": [
-            "Ginie",
-            "Zginął dzisiaj"
+            "Zginął dzisiaj",
+            "Ginie"
         ],
         "setup": false,
         "ability": "Każdej nocy*, jeśli dziś nikt nie zginął: wybierz gracza, który umrze. Kiedy umrzesz po raz pierwszy, będziesz nadal żyć, ale będziesz rejestrowany jako martwy.",
@@ -824,9 +825,9 @@
         "otherNight": 37,
         "otherNightReminder": "Pukka wskazuje na gracza, ten gracz zostaje zatruty. Gracz zatruty poprzedniej nocy umiera.",
         "reminders": [
-            "Ginie",
-            "Ginie",
-            "Zatruty"
+            "Zatruty",
+            "Zatruty",
+            "Ginie"
         ],
         "setup": false,
         "ability": "Każdej nocy, wybierz gracza, który zostanie zatruty. Poprzedni zatruty gracz umiera, po czym zdrowieje.",
@@ -842,9 +843,9 @@
         "otherNight": 38,
         "otherNightReminder": "Jeden gracz, którego Shabaloth wybrał poprzedniej nocy, może zostać wskrzeszony. Shabaloth wskazuje na dwóch graczy. Ci gracze umierają.",
         "reminders": [
-            "Żyje",
-            "Żyje",
-            "Ginie"
+            "Ginie",
+            "Ginie",
+            "Żyje"
         ],
         "setup": false,
         "ability": "Każdej nocy* wybierz 2 graczy, którzy umrą. Martwy gracz wybrany poprzedniej nocy może zostać zwymiotowany.",
@@ -860,10 +861,10 @@
         "otherNight": 39,
         "otherNightReminder": "Jeśli Po nie wybrał nikogo poprzedniej nocy: Po wskazuje na trzech graczy. W przeciwnym razie: Po albo kręci głową na \"nie\" lub wskazuje na gracza. Wybrani gracze umierają.",
         "reminders": [
-            "3 Ataki",
-            "3 Ataki",
-            "3 Ataki",
-            "Ginie"
+            "Ginie",
+            "Ginie",
+            "Ginie",
+            "3 Ataki"
         ],
         "setup": false,
         "ability": "Każdej nocy*, możesz wybrać gracza, który umrze. Jeśli ostatnim razem nie wybrałeś nikogo: tej nocy wybierz 3 graczy.",
@@ -925,8 +926,8 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Nominowany Zły",
-            "Nominowany Dobry"
+            "Nominowany Dobry",
+            "Nominowany Zły"
         ],
         "setup": false,
         "ability": "Tylko Bajarz może nominować. Co najmniej jeden przeciwny gracz musi być nominowany każdego dnia.",
@@ -969,9 +970,7 @@
         "firstNightReminder": "Śniączka wskazuje gracza. Pokaż 1 token dobrej postaci i 1 złej",
         "otherNight": 72,
         "otherNightReminder": "jeden z nich jest prawidłowy.",
-        "reminders": [
-            "jeden z nich jest prawidłowy."
-        ],
+        "reminders": [],
         "setup": false,
         "ability": "Każdej nocy wybierz gracza (nie siebie, nie Podróżnego). Zobaczysz 1 dobrą i 1 złą postać, jedna z nich jest prawdziwa.",
         "special": null,
@@ -1102,7 +1101,9 @@
         "firstNightReminder": "Filozof albo kręci głową na \"nie\" albo wskazuje dobrą postać na arkuszu. Jeśli wybrał postać: zamień token Filozofa z tokenem wybranej postaci i umieść przy nim token przypomnienia 'Jest Filozofem'. Jeśli wybrana postać jest w grze: umieść token 'Pijany' przy tym graczu.",
         "otherNight": 6,
         "otherNightReminder": "Jeśli Filozof nie użył jeszcze swojej umiejętności: Filozof albo kręci głową na \"nie\" albo wskazuje dobrą postać na arkuszu. Jeśli wybrał postać: zamień token Filozofa z tokenem wybranej postaci i umieść przy nim token przypomnienia 'Jest Filozofem'. Jeśli wybrana postać jest w grze: umieść token 'Pijany' przy tym graczu.",
-        "reminders": [],
+        "reminders": [
+            "Pijany"
+        ],
         "setup": false,
         "ability": "Raz w trakcie gry, nocą, wybierz dobrą postać – uzyskujesz jej zdolność. Jeśli ta postać jest w grze, jest od teraz pijana.",
         "special": [
@@ -1298,7 +1299,8 @@
         "otherNight": 40,
         "otherNightReminder": "Fang Gu wskazuje gracza. Gracz ten umiera. Lub, jeśli ten gracz jest Outsiderem i nie ma w grze innego Fang Gu - Demon ginie zamiast wybranego gracza. Wybrany gracz jest teraz złym Fang Gu. Obudź nowego Fang Gu. Pokaż mu kartę 'JESTEŚ' i token Fang Gu, potem pokaż kciukiem w dół, że jest zły.",
         "reminders": [
-            "Ginie"
+            "Ginie",
+            "Raz"
         ],
         "setup": true,
         "ability": "Każdej nocy* wybierz gracza, który umiera. Pierwszy Outsider, którego zabijesz w ten sposób, zostaje złym Fang Gu, a Ty giniesz zamiast niego. [+1 Outsider].",
@@ -1314,13 +1316,13 @@
         "otherNight": 44,
         "otherNightReminder": "Vigormortis wskazuje gracza. Gracz ten umiera. Jeśli był to sługus, to nadal może korzystać on ze swojej zdolności, a jeden z jego sąsiadujących Mieszczan zostaje na stałe zatruty.",
         "reminders": [
+            "Ginie",
+            "Ma zdolność",
+            "Ma zdolność",
             "Ma zdolność",
             "Zatruty",
             "Zatruty",
-            "Zatruty",
-            "Ginie",
-            "Ginie",
-            "Ginie"
+            "Zatruty"
         ],
         "setup": true,
         "ability": "Każdej nocy* wybierz gracza, który umiera. Sługusi, których zabijesz, nadal posiadają swoją umiejętność i zatruwają 1 sąsiadującego Mieszczanina. [-1 Outsider].",
@@ -1336,9 +1338,9 @@
         "otherNight": 41,
         "otherNightReminder": "No Dashii wskazuje gracza. Ten gracz umiera.",
         "reminders": [
-            "Zatruty",
             "Ginie",
-            "Ginie"
+            "Zatruty",
+            "Zatruty"
         ],
         "setup": false,
         "ability": "Każdej nocy* wybierz gracza, który umiera. Dwójka sąsiadujących z Tobą Mieszczan jest zatruta.",
@@ -1370,8 +1372,10 @@
         "otherNight": 1,
         "otherNightReminder": "Wybierz gracza, obudź go i powiedz, która moc Baristy ma na niego wpływ. Potraktuj go zgodnie z tą mocą (trzeźwy/zdrowy/prawdziwe informacle lub aktywuj ich zdolność dwa razy).",
         "reminders": [
-            "2x Zdolność",
-            "Trzeźwy i Zdrowy"
+            "Trzeźwy i Zdrowy",
+            "2x Zdolność"
+			
+			
         ],
         "setup": false,
         "ability": "Każdej nocy, aż do zmierzchu, 1) gracz trzeźwieje, zdrowieje i dostaje prawdziwe informacje, lub 2) ich zdolność działa dwa razy. Gracz dowiaduje się, która opcja na niego działa.",
@@ -1483,8 +1487,8 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Ma zdolność",
-            "Szaleje"
+            "Szaleje",
+            "Ma zdolność"
         ],
         "setup": false,
         "ability": "Zaczynasz znając 1 postać Mieszczanina w grze. Jeśli 'szalejesz', że jesteś tą postacią, zyskujesz jej zdolność, gdy umrze.",
@@ -1514,9 +1518,9 @@
         "otherNight": 10,
         "otherNightReminder": "Kaznodzieja wybiera gracza. Jeśli wybrany został Sługus: przebudź Sługusa i pokaż kartę 'Ta postać Cię wybrała', a następnie token Kaznodziei.",
         "reminders": [
-            "Na kazaniu",
-            "Na kazaniu",
-            "Na kazaniu"
+            "Brak zdolności",
+            "Brak zdolności",
+            "Brak zdolności"
         ],
         "setup": false,
         "ability": "Każdej nocy wybierz gracza: Sługus, jeśli zostanie wybrany, dowie się tego. Wszyscy wybrani Sługusi nie mają żadnej zdolności.",
@@ -1576,6 +1580,7 @@
         "otherNight": 32,
         "otherNightReminder": "Likantrop wskazuje na żywego gracza: jeśli ten gracz jest dobry, to umiera i nikt inny nie może umrzeć dzisiejszej nocy.",
         "reminders": [
+            "Fałszywy Pazur",
             "Ginie"
         ],
         "setup": false,
@@ -1768,8 +1773,8 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Zginął",
-            "Zatruty"
+            "Zatruty",
+            "Lunch"
         ],
         "setup": false,
         "ability": "Masz zdolność postaci ostatniego straconego gracza. Jeśli była zła, zostajesz zatruty dopóki dobry gracz nie umrze w wyniku egzekucji.",
@@ -1799,7 +1804,8 @@
         "otherNight": 17,
         "otherNightReminder": "Akrobata wybiera gracza. :przypomnienie:",
         "reminders": [
-            "Ginie"
+            "Ginie",
+            "Wybrany"
         ],
         "setup": false,
         "ability": "Każdej nocy*, wybierz gracza: jeśli tej nocy będzie pijany lub zatruty, umrzesz.",
@@ -1892,7 +1898,8 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Zatruty"
+            "Zatruty",
+            "Znany"
         ],
         "setup": false,
         "ability": "Pierwszej nocy zajrzyj do Grymuaru i wybierz gracza: jest zatruty. 1 dobry gracz wie, że w grze jest Wdowa.",
@@ -1957,8 +1964,8 @@
         "otherNight": 27,
         "otherNightReminder": "Obudź pierwszego dobrego gracza, który wypowiedział sekretne słowo Mezofelesa i pokaż mu kartę 'Jesteś' oraz kciukiem w dół sygnał zła",
         "reminders": [
-            "Brak zdolności",
-            "Będzie zły"
+            "Będzie złym",
+            "Brak zdolności"
         ],
         "setup": false,
         "ability": "Zaczynasz znając sekretne słowo. Pierwszy dobry gracz, który wypowie to słowo, tej nocy staje się zły.",
@@ -2061,7 +2068,7 @@
             "1",
             "2",
             "3",
-            "Wybrał śmierć",
+			"Wybrał śmierć",
             "Wybrał życie"
         ],
         "setup": false,
@@ -2078,8 +2085,8 @@
         "otherNight": 34,
         "otherNightReminder": "Wybierz gracza, ten gracz umiera.",
         "reminders": [
-            "Zaraz zginie",
-            "Ginie"
+            "Ginie",
+            "Może zginąć"
         ],
         "setup": true,
         "ability": "Każdej nocy* gracz może umrzeć. Egzekucje kończą się niepowodzeniem, jeśli tylko zło głosowało. Jesteś rejestrowany zarówno jako Demon jak i Sługus. [Większość graczy to Legion].",
@@ -2118,7 +2125,11 @@
         "firstNightReminder": "",
         "otherNight": 0,
         "otherNightReminder": "",
-        "reminders": [],
+        "reminders": [
+            "Dzień 1",
+            "Dzień 2",
+            "Dzień 3"
+        ],
         "setup": true,
         "ability": "Trzeciego dnia Sługusy stają się Awanturnikami, a nominowani umierają, ale natychmiast nominują żywego gracza. To musi się stać.",
         "special": null
@@ -2132,9 +2143,7 @@
         "firstNightReminder": "",
         "otherNight": 0,
         "otherNightReminder": "",
-        "reminders": [
-            "Dead"
-        ],
+        "reminders": [],
         "setup": false,
         "ability": "Raz dziennie możesz zabić żywego sąsiada, jeśli twój drugi sąsiad się zgodzi.",
         "special": null
@@ -2149,7 +2158,8 @@
         "otherNight": 20,
         "otherNightReminder": "",
         "reminders": [
-            "Zaraz zginie"
+            "Zaraz zginie",
+            "Pijany"
         ],
         "setup": false,
         "ability": "Wszyscy gracze zamykają oczy podczas głosowania, a wynik głosowania jest tajny. Głosy oddane na Ciebie liczą się tylko wtedy, gdy Ty zagłosujesz.",
@@ -2305,7 +2315,7 @@
         "otherNight": 50,
         "otherNightReminder": "Kazali wskazuje na gracza, który umiera.",
         "reminders": [
-            "Martwy"
+            "Ginie"
         ],
         "setup": true,
         "ability": "Każdej nocy*, wybierz gracza: ten gracz umiera. [Ty wybierasz, którzy gracze są Sługusami. -? to +? Outsiders]",
@@ -2337,9 +2347,9 @@
         "otherNight": 49,
         "otherNightReminder": "Wybierz graczy, od zera do liczby publicznie wypowiedzianej dzisiaj tajnej frazy przez Yaggababble. Ci gracze umierają.",
         "reminders": [
-            "Martwy",
-            "Martwy",
-            "Martwy"
+            "Ginie",
+            "Ginie",
+            "Ginie"
         ],
         "setup": false,
         "ability": "Zaczynasz znając tajną frazę. Za każde publiczne wypowiedzenie tej frazy dzisiaj, gracz może umrzeć.",
@@ -2373,7 +2383,7 @@
         "otherNight": 58,
         "otherNightReminder": "Ogłoś, że Banshee umarła.",
         "reminders": [
-            "Ma Umiejętność"
+            "Ma zdolność"
         ],
         "setup": false,
         "ability": "Jeśli Demon Cię zabił: wszyscy gracze dowiadują się o tym. Od teraz możesz nominować dwukrotnie w czasie dnia oraz głosować dwukrotnie per nominacja.",
@@ -2668,11 +2678,11 @@
         "firstNightReminder": "",
         "otherNightReminder": "",
         "reminders": [
-            "Reincarnated",
-            "Reincarnated",
-            "Reincarnated",
-            "Reincarnated"
-        ],
+		 "Reinkarnowany",
+         "Reinkarnowany",
+         "Reinkarnowany",
+         "Reinkarnowany"
+		 ],
         "flavor": ""
     },
     {
@@ -2755,9 +2765,9 @@
         "otherNight": 1,
         "otherNightReminder": "",
         "reminders": [
-            "Fałszywe informacje",
-            "Fałszywe informacje",
-            "Odwiedzający"
+            "Odwiedzający",
+            "Odwiedzający",
+            "Fałszywe informacje"
         ],
         "setup": false,
         "ability": "Każdego dnia, 3 graczy może wybrać się do Ciebie w odwiedziny. W nocy*, każdy odwiedzający dowiaduje się, ilu odwiedzających jest złych, ale jeden dostaje fałszywe informacje.",
@@ -2787,7 +2797,7 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Użyty"
+            "Brak zdolności"
         ],
         "setup": false,
         "ability": "Raz na grę, jeden dobry gracz może uzyskać fałszywe informacje.",
@@ -2847,7 +2857,9 @@
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
-            "Jest rejestrowany nieprawdziwie?"
+            "Rejestrowany fałszywie?",
+            "Powiązani",
+            "Powiązani"
         ],
         "setup": false,
         "ability": "Wiadomo, że 2 sąsiadujących graczy jest w tej samej drużynie. Raz na grę, jeden z nich jest rejestrowany niezgodnie z prawdą",
